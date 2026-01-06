@@ -1,0 +1,13 @@
+model:
+  random_forest:
+    n_estimators: 150
+    max_depth: 10
+    random_state: 42
+
+recommendation:
+  neighbors: 5
+  distance_metric: euclidean
+
+data:
+  macro_file: data/raw/Min_macros_for_height_and_weight.xlsx
+  food_file: data/raw/Food_data_generated_with_dietIDs.csv
